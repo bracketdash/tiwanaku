@@ -173,9 +173,6 @@
 /* ---------- larger screens: the board beside the brushes ---------- */
 @media (min-width: 960px) {
   .ps-container.ps-panes { --ps-gutter: var(--ps-space-6); --ps-pane-1: 408px; }
-  /* Playset's side-by-side layout and its first-in-pane spacing sit in its layer, below this file, so the rules above would win; restate them. */
-  .ps-app > .ps-container.ps-panes { align-items: start; display: grid; }
-  .ps-panes > .ps-pane > h2:first-child { margin-top: 0; }
   .ps-pane > .board-wrap { margin: 0 auto; width: fit-content; }
   .ps-pane .grid { --cell: min(64px, calc(344px / var(--cols))); }
 }
