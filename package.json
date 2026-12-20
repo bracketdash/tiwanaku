@@ -1,0 +1,11 @@
+{
+  "name": "tiwanaku",
+  "private": true,
+  "description": "Copy in your Tiwanaku board, the terrains and the crops you know, and the solver works out every crop.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "playset": "^1.1.0"
+  }
+}
