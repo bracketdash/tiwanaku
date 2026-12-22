@@ -437,7 +437,7 @@
         label += `, could be ${vals.map(v => CROPS[v - 1].name).join(' or ')}`;
       }
       if (check.conflicts.has(i)) cls.push('conflict');
-      html += `<div class="${cls.join(' ')}" style="${style}" data-i="${i}" role="gridcell" aria-label="${label}">${inner}</div>`;
+      html += `<div class="${cls.join(' ')}" style="${style}" data-i="${i}" role="img" aria-label="${label}">${inner}</div>`;
     }
     el.grid.style.setProperty('--cols', cols);
     el.grid.style.setProperty('--rows', rows);

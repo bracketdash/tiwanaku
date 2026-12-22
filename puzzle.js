@@ -13,7 +13,7 @@
 
 /*
  * Game configuration: the terrains and crops of the board game.
- * icon: id of an SVG symbol in index.html; key: Build-mode keyboard shortcut;
+ * icon: id of an SVG symbol in index.html; key: keyboard shortcut;
  * light: a pale tile that needs dark text on it.
  * The order of TERRAINS is stored in saved games, so add new ones at the end.
  */
@@ -38,7 +38,7 @@ const cropName = v => `${CROPS[v - 1].name} (${v})`;
 const Puzzle = (() => {
   /* ---------- grid helpers ---------- */
 
-  /** Orthogonal and 8-way neighbor lists for every cell of a rows x cols grid (shared: logic/grid.js). */
+  /** Orthogonal and 8-way neighbor lists for every cell of a rows x cols grid (from Playset's utils plugin). */
   const neighbors = (rows, cols) => Playset.grid.neighbors(rows, cols);
 
   /** A board: terrain[i] is a TERRAINS index or null (unrevealed); crop[i] is 1..MAX_CROP or null. */
@@ -76,7 +76,7 @@ const Puzzle = (() => {
     return c;
   }
 
-  // Shared: logic/random.js, loaded before this file.
+  // From Playset's utils plugin, loaded before this file.
   const shuffle = Playset.random.shuffle;
 
   function pickWeighted(weights, rng) {
@@ -211,7 +211,7 @@ const Puzzle = (() => {
 
   /* ---------- generator ---------- */
 
-  // Every order of the crops 1..k, for each region size k. Shared: logic/combos.js.
+  // Every order of the crops 1..k, for each region size k (from Playset's utils plugin).
   const PERMS = Array.from({ length: MAX_CROP + 1 }, (_, k) => Playset.combos.permutations(Array.from({ length: k }, (_, i) => i + 1)));
 
   /**
