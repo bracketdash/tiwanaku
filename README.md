@@ -20,4 +20,4 @@ The examples are made by growing random areas of up to five tiles, giving them t
 
 [Playset](https://bracketdash.github.io/playset/) draws the page: its stylesheet, the help window and the light / dark / system switch. Its utils plugin saves the board, finds each tile's neighbors, shuffles for the examples and lists the ways an area's crops could go. All of it loads from jsDelivr, so the folder is just the page, `app.js` (the page's code), `puzzle.js` (the rules, the solver and the puzzle maker) and `styles.css`. Open `index.html` straight from disk, or see it live.
 
-Tests: `npm install`, then `npm test`. `tests/engine.test.js` checks the rules, the solver and the puzzle maker.
+Tests: `npm install`, then `npm test`. `tests/engine.test.js` checks the rules, the solver and the puzzle maker. `tests/page.test.js` checks that `index.html` asks for the newest copy of each file. Run `npm run stamp` after changing one, so nobody's browser mixes the new page with an old file it had saved.
