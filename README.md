@@ -14,7 +14,7 @@ Undo and Redo step through your changes, Example deals a random board to try (al
 
 Every face-up tile without a crop is a question with five possible answers. The rules narrow them down: an area that can't grow any bigger must use each crop from 1 to its size once; tiles in one area all differ; and no crop may sit beside the same crop. Then an exhaustive search counts the layouts that fit, stopping at two, so it knows whether the answer is certain. Hidden tiles count as unknown, so the solver only claims what your uncovered land decides.
 
-The examples are made by growing random areas of up to five tiles, giving them terrains so that no two areas of one terrain touch, filling in crops that fit, and then taking away clues one at a time while exactly one answer is left.
+The examples are made by growing random areas of up to five tiles, with crops that fit as it goes, then giving the areas terrains so that no two of one terrain touch. Then it shows crops one at a time until only one answer is left, and takes away any that turn out not to be needed.
 
 ## Built with
 
